@@ -1,0 +1,13 @@
+{
+  "name": "crm-pipeline",
+  "version": "1.0.0",
+  "description": "CRM follow-up automation pipeline — Monday.com board monitoring and alert delivery",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-data.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

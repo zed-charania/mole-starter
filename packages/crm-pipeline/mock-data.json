@@ -1,0 +1,42 @@
+[
+  {
+    "id": "item_001",
+    "name": "Acme Corp — Initial Outreach",
+    "column_values": [
+      { "id": "status", "text": "Working on it" },
+      { "id": "last_contact", "text": "2026-03-20" },
+      { "id": "owner", "text": "Adam" },
+      { "id": "notes", "text": "Sent intro email, waiting for reply" }
+    ]
+  },
+  {
+    "id": "item_002",
+    "name": "BlueSky Roofing — Proposal Sent",
+    "column_values": [
+      { "id": "status", "text": "Stuck" },
+      { "id": "last_contact", "text": "2026-03-10" },
+      { "id": "owner", "text": "Adam" },
+      { "id": "notes", "text": "Proposal sent 3/10 — no reply in 18 days" }
+    ]
+  },
+  {
+    "id": "item_003",
+    "name": "Metro Paint Co — Closed Won",
+    "column_values": [
+      { "id": "status", "text": "Done" },
+      { "id": "last_contact", "text": "2026-03-25" },
+      { "id": "owner", "text": "Adam" },
+      { "id": "notes", "text": "Signed contract, deposit received" }
+    ]
+  },
+  {
+    "id": "item_004",
+    "name": "Sunrise Electric — New Lead",
+    "column_values": [
+      { "id": "status", "text": "New Lead" },
+      { "id": "last_contact", "text": "2026-03-27" },
+      { "id": "owner", "text": "Adam" },
+      { "id": "notes", "text": "Inbound via website — hasn't been contacted yet" }
+    ]
+  }
+]
